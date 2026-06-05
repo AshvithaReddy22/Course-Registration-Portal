@@ -1,0 +1,19 @@
+body{
+font-family: Arial, sans-serif;
+}
+
+.card{
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.03);
+}
+
+.carousel img{
+object-fit:cover;
+}
+
+footer{
+margin-top:50px;
+}
